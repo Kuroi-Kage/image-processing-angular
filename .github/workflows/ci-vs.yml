@@ -1,4 +1,4 @@
-nano: ci-vs
+name: ci-vs
 on:
   pull_request:
 
