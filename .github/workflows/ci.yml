@@ -1,0 +1,13 @@
+name: ci-vs
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  node:
+    uses: Kuroi-Kage/devsecops-platform/.github/workflows/node-ci.yml@v0.1.1
+    with:
+      working-directory: "."
+      node-version: "22"
