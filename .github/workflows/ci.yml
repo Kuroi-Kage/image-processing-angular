@@ -11,3 +11,11 @@ jobs:
     with:
       working-directory: "."
       node-version: "22"
+  security:
+    uses: Kuroi-Kage/devsecops-platform/.github/workflows/security-baseline.yml@v0.2.2
+    permissions:
+      contents: read
+      security-events: write
+    with:
+      semgrep-configs: "--config p/typescript --config p/owasp-top-ten"
+      semgrep-paths: "."
